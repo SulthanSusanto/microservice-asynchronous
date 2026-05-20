@@ -14,6 +14,10 @@ const transactionRoutes = require('./routes/transaction.route');
 
 app.use('/api/transactions', transactionRoutes);
 
+const eventRoutes = require('./routes/event.route');
+
+app.use('/api/events', eventRoutes);
+
 // Koneksi ke database
 sequelize
   .authenticate()

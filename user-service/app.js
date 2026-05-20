@@ -11,6 +11,11 @@ app.get('/', (req, res) => res.send('API aktif!'));
 
 // tambahkan routing kamu dibawah sini
 app.use('/api/users', userRoutes);
+/////
+
+const eventRoutes = require('./routes/event.route');
+app.use('/api/events', eventRoutes);
+/////
 
 // Koneksi ke database
 sequelize
@@ -27,6 +32,6 @@ sequelize
   });
 
 // Jalankan server
-app.listen(4002, () => {
-  console.log('🚀 Server jalan di http://localhost:4002');
+app.listen(4001, () => {
+  console.log('🚀 Server USER jalan di http://localhost:4001');
 });

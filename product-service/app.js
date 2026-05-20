@@ -28,6 +28,6 @@ sequelize
   });
 
 // Jalankan server
-app.listen(4001, () => {
-  console.log('🚀 Server jalan di http://localhost:4001');
+app.listen(4002, () => {
+  console.log('🚀 Server jalan di http://localhost:4002');
 });
